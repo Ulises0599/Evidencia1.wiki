@@ -1,5 +1,5 @@
-Digrama con las clases eplicacion
-
+Digrama con las clases explicacion
+![](https://www.pinterest.ca/pin/862580134865608051)
 
 Guías:
 Configuración 
