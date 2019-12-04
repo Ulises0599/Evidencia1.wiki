@@ -1,7 +1,4 @@
-Digrama con las clases explicacion
-https://www.pinterest.ca/pin/862580134865608051
 
-Guías:
 Configuración 
 
 1.	Inicializar el repositorio donde esta el código fuente del proyecto
