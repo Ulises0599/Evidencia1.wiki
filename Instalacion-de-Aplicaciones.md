@@ -1,3 +1,4 @@
+*************************************************************
 **Descarga de aplicacion "Visual Studio Code" **
 
 
@@ -5,6 +6,10 @@
 
 2.- Se les da clic a las opciones “siguiente” hasta que se termine de instalar.
 
+*************************************************************
+
+
+*************************************************************
 **Descarga de Git Bash**
 
 1.-Se ingresa a la liga https://git-scm.com/downloads
@@ -13,7 +18,11 @@
 
 3.-Se espera a que termine su instalación.
 
-4.- finaliza la isntalacion 
+4.- finaliza la instalacion 
+
+*************************************************************
+
+*************************************************************
 
 **Descarga de Gradle**
 
@@ -45,3 +54,6 @@
 
 
 14.- Gracias a esta instalacion podemos utilizar el comando "Gradle build" para poder compilar el codigo y "Gradle run" para poder ejecutarlo 
+
+*************************************************************
+
