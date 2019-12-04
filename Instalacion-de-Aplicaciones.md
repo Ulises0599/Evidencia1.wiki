@@ -8,8 +8,11 @@
 **Descarga de Git Bash**
 
 1.-Se ingresa a la liga https://git-scm.com/downloads
+
 2.-Se abre el instalador para ello se le tiene que dar “next” a todos los pasos.
+
 3.-Se espera a que termine su instalación.
+
 4.- finaliza la isntalacion 
 
 **Descarga de Gradle**
